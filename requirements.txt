@@ -1,0 +1,3 @@
+fastapi
+uvicorn
+anthropic  # optional, enables LLM planner
