@@ -13,5 +13,4 @@ Key design choices
 - Refund > 5000 or outside policy never auto-executes. Retries hit idempotency key.
 - Rule-based planner = deterministic evals; swap to LLM for real tool-selection numbers.
 
-TODO to make it resume-ready: deploy (Render/Railway), grow evals to 30+ cases, run with LLM planner and record
-p95 latency + cost/case, write 5 failure modes, add a small approval UI.
+.
